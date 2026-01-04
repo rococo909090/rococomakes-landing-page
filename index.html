@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RococoMakes - A lifelong explorer of intelligence, documenting the evolution from curious coder to AI thinker.">
+    <title>RococoMakes - AI & Programming Learning</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">RococoMakes</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#programs" class="nav-link">Projects</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#news" class="nav-link">News</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">A lifelong explorer of intelligence, I document my evolution from curious coder to AI thinker.</h1>
+            <p class="hero-subtitle">MY AI & PROGRAMMING LEARNING</p>
+            <div class="hero-buttons">
+                <a href="#programs" class="btn btn-primary">Explore Programs</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder"></div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs">
+        <div class="container">
+            <h2 class="section-title">MY PROGRAMS</h2>
+            <p class="section-subtitle">All Posts</p>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-icon">C#</div>
+                    <h3 class="program-title">C# Programs</h3>
+                    <p class="program-description">Apply object-oriented principles to create structured, efficient, and scalable software systems.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon">🐍</div>
+                    <h3 class="program-title">Python Programs</h3>
+                    <p class="program-description">Analyze data, automate tasks, and bring AI concepts to life through simple, elegant code.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon">.NET</div>
+                    <h3 class="program-title">.NET</h3>
+                    <p class="program-description">Understand how powerful libraries, runtime systems, and APIs connect software layers together.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon">✨</div>
+                    <h3 class="program-title">Vibe Coding</h3>
+                    <p class="program-description">With an architectural mindset, I code with AI friends like Copilot to design clear, flowing systems that deliver real results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Rococo</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Welcome to my journey of exploration and learning in the world of artificial intelligence and programming. I'm passionate about documenting my evolution from a curious coder to an AI thinker, sharing insights, projects, and discoveries along the way.</p>
+                    <p>Through this platform, I showcase my work across multiple programming languages and frameworks, always with a focus on clean architecture, efficient design, and the innovative approach I call "Vibe Coding" - where AI tools enhance the creative coding process.</p>
+                    <p>Join me as I continue to explore the fascinating intersection of human creativity and artificial intelligence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2 class="section-title">Blog</h2>
+            <p class="section-subtitle">Coming soon - Insights, tutorials, and thoughts on AI and programming</p>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="news">
+        <div class="container">
+            <h2 class="section-title">News</h2>
+            <p class="section-subtitle">Stay updated with the latest updates and announcements</p>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="support">
+        <div class="container">
+            <h2 class="section-title">Support Me</h2>
+            <p class="support-text">Help support my AI and programming journey—your donation fuels free content, projects, and creative tools for future innovators!</p>
+            <div class="support-info">
+                <p class="support-label">My PayID:</p>
+                <p class="support-payid">rococoli@up.me</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Rococo</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First name</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last name</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message <span class="required">*</span></label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit</button>
+                <div class="form-message" id="formMessage"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Follow Me</h3>
+                    <div class="social-links">
+                        <a href="mailto:contact@rococomakes.ai" class="social-link">Email</a>
+                        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#programs">Projects</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#news">News</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2035 by RococoMakes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
